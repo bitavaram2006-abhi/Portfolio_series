@@ -1,5 +1,5 @@
 /**
- * Central portfolio data — generated from Sushmita's resume (Sushmita_dasari.pdf).
+ * Central portfolio data — generated from Sushmita's resume (Sushmita_Bitavaram.pdf).
  * Every fact on the site comes from this file. Update it here and the whole site follows.
  * Nothing here should be added unless it appears on the resume.
  */
@@ -7,45 +7,52 @@
 export type Palette = { from: string; via: string; to: string; accent: string };
 
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  displayName: 'Sushmita Dasari',
-  firstName: 'SUSHMITA',
+  fullName: 'ABHINAV SAI BITAVARAM',
+  displayName: 'Abhinav Sai Bitavaram',
+  firstName: 'ABHINAV SAI',
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
-  originalLabel: 'A DASARI ORIGINAL',
-  role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
+  originalLabel: 'A Bitavaram ORIGINAL',
+  role: 'Web Developer',
+  tagline: ['Web Developer', 'CSE', 'Python'],
   intro:
-    'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
-  location: 'Surampalem, Andhra Pradesh',
-  email: 'sushmitadasari17@gmail.com',
+    'A B.Tech Computer Science student (CGPA 9.04) and Web developer building AI-powered platforms, Websites .',
+  location: 'Kagaznagar, Telangana',
+  email: 'bitavaram2006@gmail.com',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    linkedin: 'https://www.linkedin.com/in/abhinavsaibitavaram09',
+    github: 'https://github.com/bitavaram2006-abhi',
   },
-  resumePdf: '/assets/Sushmita_Dasari_Resume.pdf',
+  resumePdf: '/assets/ABHINAV_SAI_BIT_RESUME.pdf',
   portrait: {
     src: '/assets/portrait-720.webp',
     srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    alt: 'Portrait of Sushmita Dasari',
+    alt: 'Portrait of Abhinav SaiBitavaram',
   },
-  interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
+  interests: ['Web Design', 'Graphic Design', 'Python'],
 };
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'Bachelor of Technology — Artificial Intelligence and Machine Learning',
-    period: 'October 2023 – Present',
-    score: 'CGPA 9.10',
+    school: 'MARRI LAXMAN REDDY INSTITUTE OF TECHNOLOGY AND MANAGEMENT',
+    place: 'Dundigal',
+    degree: 'Bachelor of Technology — Computer Science and Engineering',
+    period: '2024 – Present',
+    score: 'CGPA 9.04',
   },
   {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
-    degree: 'BIEAP — MPC',
-    period: 'June 2021 – May 2023',
-    score: 'Score 925/1000',
+    school: 'Sri Abhidha Junior College',
+    place: 'Hyderabad',
+    degree: 'MPC',
+    period: 'June 2022 – May 2024',
+    score: 'Score 919/1000',
+  },
+  {
+    school: 'rabindra High School',
+    place: 'Mudhole',
+    degree: '10th',
+    period: '2022',
+    score: 'CGPA 9.8/10',
   },
 ];
 
@@ -107,8 +114,8 @@ export const projects: Project[] = [
       { value: '45%', label: 'faster decision turnaround' },
       { value: '8', label: 'policy categories' },
     ],
-    // The resume links to https://github.com/Sushmitadasari/PolicyGuard-AI, which is not public yet (404).
-    // Add `github: 'https://github.com/Sushmitadasari/PolicyGuard-AI',` back once the repo is public.
+    // The resume links to https://github.com/SushmitaBitavaram/PolicyGuard-AI, which is not public yet (404).
+    // Add `github: 'https://github.com/SushmitaBitavaram/PolicyGuard-AI',` back once the repo is public.
     palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
     motif: 'shield',
   },
@@ -136,7 +143,7 @@ export const projects: Project[] = [
       { value: '40%', label: 'faster API response' },
       { value: '3×', label: 'throughput under load' },
     ],
-    github: 'https://github.com/Sushmitadasari/Payment-gateway-system-Project',
+    github: 'https://github.com/SushmitaBitavaram/Payment-gateway-system-Project',
     palette: { from: '#1a0d02', via: '#8a4a07', to: '#0a0806', accent: '#ffb547' },
     motif: 'flow',
   },
@@ -163,7 +170,7 @@ export const projects: Project[] = [
       { value: '0', label: 'unauthorized-access incidents' },
       { value: '45m → <2m', label: 'environment setup time' },
     ],
-    github: 'https://github.com/Sushmitadasari/Multi-Tenant-SaaS-Platform',
+    github: 'https://github.com/SushmitaBitavaram/Multi-Tenant-SaaS-Platform',
     palette: { from: '#04121f', via: '#0f4c6e', to: '#05080d', accent: '#4cc9ff' },
     motif: 'tenants',
   },
