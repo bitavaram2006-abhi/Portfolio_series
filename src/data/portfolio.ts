@@ -58,9 +58,9 @@ export const education = [
 
 export const experience = [
   {
-    company: 'Technical Hub Pvt Ltd',
-    role: 'Trainee',
-    place: 'Surampalem, AP',
+    company: 'InAmigos Foundation',
+    role: 'Graphic Designer',
+    place: 'Hyderabad',
     period: 'May 2025 – June 2026',
     points: [
       'Completed one year of intensive Full-Stack Development (FSD) training covering frontend, backend, database integration, and deployment workflows.',
